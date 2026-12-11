@@ -1,0 +1,169 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #F7F3EA;
+    color: #242421;
+    font-family: 'DM Sans', Arial, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    background-color: #FFFDF8;
+    padding: 25px;
+    text-align: center;
+    border-bottom: 1px solid #E5DFD3;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 5px;
+    font-size: 35px;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #58664F;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #A47C62;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 25px;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: #58664F;
+}
+
+h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+p {
+    color: #55554E;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+article {
+    display: inline-block;
+    width: 30%;
+    vertical-align: top;
+    margin: 1%;
+    padding: 15px;
+    background-color: #FFFDF8;
+    border-radius: 12px;
+}
+
+article img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFDF8;
+}
+
+th {
+    background-color: #58664F;
+    color: white;
+}
+
+td, th {
+    padding: 15px;
+    border: 1px solid #DDD5C8;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background-color: #F0EDE4;
+}
+
+form {
+    background-color: #FFFDF8;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #D5CFC3;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+input[type="checkbox"] {
+    width: auto;
+}
+
+button {
+    background-color: #58664F;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #899780;
+}
+
+footer {
+    background-color: #242421;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+footer p {
+    color: #F7F3EA;
+}
+
+@media (max-width: 700px) {
+    article {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+}

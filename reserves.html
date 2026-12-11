@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KŌRI SUSHI | Reserves</title>
+    <link rel="stylesheet" href="estils.css">
+</head>
+<body>
+
+<header>
+    <h1>KŌRI SUSHI</h1>
+    <nav>
+        <a href="index.html">Inici</a>
+        <a href="carta.html">La carta</a>
+        <a href="reserves.html">Reserves</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Ubicació i reserves</h2>
+    <p>Ens encantarà rebre't al nostre restaurant!</p>
+
+    <section>
+        <h2>On som?</h2>
+        <p>Adreça: Plaça de la Creu, 1, Tremp.</p>
+
+        <h3>Horaris</h3>
+        <ul>
+            <li>Dimarts a dijous: 13:00 - 15:30 i 20:00 - 22:30</li>
+            <li>Divendres i dissabte: 13:00 - 16:00 i 20:00 - 23:00</li>
+            <li>Diumenge i dilluns: tancat</li>
+        </ul>
+
+        <h3>Contacte</h3>
+        <p>Telèfon: 600 123 456</p>
+        <p>Correu: damarisdouniamelba@korisushi.com</p>
+    </section>
+
+    <section>
+        <h2>Reserva la teva taula</h2>
+
+        <form action="#" method="get">
+
+            <label for="nom">Nom i cognoms:</label>
+            <input type="text" id="nom" name="nom" required>
+            <br><br>
+
+            <label for="email">Correu electrònic:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+
+            <label for="telefon">Telèfon:</label>
+            <input type="tel" id="telefon" name="telefon">
+            <br><br>
+
+            <label for="persones">Nombre de persones:</label>
+            <select id="persones" name="persones">
+                <option>1 persona</option>
+                <option>2 persones</option>
+                <option>3 persones</option>
+                <option>4 persones</option>
+                <option>5 persones</option>
+                <option>6 o més</option>
+            </select>
+            <br><br>
+
+            <label for="data">Data:</label>
+            <input type="date" id="data" name="data" required>
+            <br><br>
+
+            <label for="hora">Hora:</label>
+            <input type="time" id="hora" name="hora" required>
+            <br><br>
+
+            <label for="missatge">Comentaris:</label>
+            <textarea id="missatge" name="missatge"></textarea>
+            <br><br>
+
+            <input type="checkbox" id="privacitat" required>
+            <label for="privacitat">Accepto la política de privacitat.</label>
+            <br><br>
+
+            <button type="submit">Enviar reserva</button>
+
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 KŌRI SUSHI</p>
+</footer>
+
+</body>
+</html>
+
